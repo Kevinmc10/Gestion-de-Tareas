@@ -12,7 +12,7 @@ public String getTipo() {
 }
 
 public int getsuma() {
-    return 5 + 25;
+    return 5 + 30;
 
 }
     
